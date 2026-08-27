@@ -1,0 +1,35 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+   
+    <SolidColorBrush x:Key="colBackground" Color="White"/>
+    <SolidColorBrush x:Key="colFont" Color="Black"/>
+   
+    <Style TargetType="TextBox">
+        <Setter Property="Background" Value="{StaticResource colBackground}"/>
+        <Setter Property="Foreground" Value="{StaticResource colFont}"/>
+    </Style>
+
+    <Style TargetType="ToolBarTray">
+        <Setter Property="Background" Value="{StaticResource colBackground}"/>
+    </Style>
+    <Style TargetType="ToolBar">
+        <Setter Property="Background" Value="{StaticResource colBackground}"/>
+    </Style>
+    <Style TargetType="Menu">
+        <Setter Property="Background" Value="{StaticResource colBackground}"/>
+        <Setter Property="Foreground" Value="{StaticResource colFont}"/>
+    </Style>
+    <Style TargetType="MenuItem">
+        <Setter Property="Background" Value="{StaticResource colBackground}"/>
+        <Setter Property="Foreground" Value="{StaticResource colFont}"/>
+    </Style>
+    <Style TargetType="ComboBoxItem">
+        <Setter Property="Background" Value="{StaticResource colBackground}"/>
+        <Setter Property="Foreground" Value="{StaticResource colFont}"/>
+    </Style>
+    <Style TargetType="ComboBox" x:Key="ComboboxStyle">
+        <Setter Property="Background" Value="{StaticResource colBackground}"/>
+        <Setter Property="Foreground" Value="{StaticResource colFont}"/>
+    </Style>
+
+</ResourceDictionary>
